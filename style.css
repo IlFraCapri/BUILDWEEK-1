@@ -1,0 +1,124 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+
+
+body {
+    background: url(assets/bg.jpg) no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left: 150px;
+}
+
+.logo img {
+    height: 40px;
+}
+
+.logo {
+    margin: 40px;
+}
+
+.title {
+    color: white;
+    font-size: 70px;
+
+}
+
+.title2 {
+    margin-top: -30px;
+    font-size: larger;
+}
+
+.subtitle {
+    color: deeppink;
+}
+
+.lista {
+    margin-top: 50px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+main,
+.testo,
+.lista,
+footer {
+    color: white;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+#bottone {
+    font-size: 30px;
+    background-color: #00FFFF;
+    color: black;
+    padding: 10PX 20px;
+    border-radius: 0%;
+}
+
+
+.quiz {
+    background-color: black;
+}
+
+.containerQuiz {
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    padding: 10px 20px;
+    width: 400px;
+    height: 80px;
+    border-radius: 40px;
+    font-size: 16px;
+}
+
+#answers {
+    display: flex;
+    justify-content: center;
+    padding: 0%;
+    margin: 18px;
+}
+
+#answers2 {
+    display: flex;
+    justify-content: center;
+    padding: 0%;
+    margin: 18px;
+}
+
+.clicked {
+    background-color: #d20094;
+    color: white;
+}
+
+#result {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    color: white;
+    font-size: 40px;
+}
+
+#counterFooter {
+    display: flex;
+    justify-content: center;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    margin-top: 100px;
+}
